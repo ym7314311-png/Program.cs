@@ -64,7 +64,7 @@ public class Employee
     {
         Name = "Unknown";
         Age = 18;
-        Salary = 0;
+        salary = 0;
     }
     public Employee(string name, int age, double salary)
     {
