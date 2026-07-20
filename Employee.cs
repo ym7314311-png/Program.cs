@@ -82,6 +82,10 @@ public class Employee
         {
             Salary += amount;
         }
+        else if (amount == 0)
+        {
+
+        }
         else
         {
             Console.WriteLine("Error : Raise amount must be a positive value");
